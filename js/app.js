@@ -1,5 +1,5 @@
-import { exchangeLineCode, loadMemberInfo, loadOpenSessions, loadSignupCount, submitRegistration } from "./api-client.js?v=1231b";
-import { EVENT } from "./event-config.js?v=1231b";
+import { exchangeLineCode, loadMemberInfo, loadOpenSessions, loadSignupCount, submitRegistration } from "./api-client.js?v=1231c";
+import { EVENT } from "./event-config.js?v=1231c";
 
 const LINE_HOST_ALLOWLIST = new Set(["r.botbonnie.com", "line.me"]);
 const DONE_KEY = "ppa_signup_done";
@@ -271,12 +271,12 @@ function lineAuthUrl(token) {
 // 內建瀏覽器：要學員親手點按鈕才叫得起 LINE App（自動跳轉會被擋）；LINE App 裡打開 LIFF 頁再走同一套 LINE 登入，已登入所以不用帳密
 function showOpenLine(token) {
   showDone({ text: "", lineUrl: "" });
-  qs("[data-done-title]").textContent = "最後一步：打開 LINE 領取直播連結";
+  qs("[data-done-title]").textContent = "最後一步：前往 LINE 領取直播連結";
   qs("[data-done-text]").textContent = "點下方按鈕會打開 LINE，按「許可」並加入好友，專屬直播連結就會傳到你的 LINE。";
   qsa("[data-line-link]").forEach((link) => {
     link.href = `line://app/${EVENT.liffId}?t=${encodeURIComponent(token)}`;
     link.target = "_self";
-    link.textContent = "打開 LINE 領取直播連結";
+    link.textContent = "前往 LINE 領取直播連結";
   });
   const fallback = document.createElement("a");
   fallback.className = "hts-line-fallback";
