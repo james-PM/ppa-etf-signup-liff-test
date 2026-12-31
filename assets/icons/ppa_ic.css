@@ -1,0 +1,647 @@
+@font-face {
+  font-family: 'ppa_ic';
+  src:
+    url('fonts/ppa_ic.ttf?crzlhc') format('truetype'),
+    url('fonts/ppa_ic.woff?crzlhc') format('woff'),
+    url('fonts/ppa_ic.svg?crzlhc#ppa_ic') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon_"], [class*=" icon_"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'ppa_ic' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon_lock_simple_fill:before {
+  content: "\e9ce";
+}
+.icon_text_align_left:before {
+  content: "\e9cd";
+}
+.icon_paint_brush:before {
+  content: "\e9cc";
+}
+.icon_chat_ai:before {
+  content: "\e9c8";
+}
+.icon_list_push_pin:before {
+  content: "\e9c9";
+}
+.icon_thumbs_down_fill:before {
+  content: "\e9ca";
+}
+.icon_thumbs_down:before {
+  content: "\e9cb";
+}
+.icon_kkbox_logo:before {
+  content: "\e9c7";
+}
+.icon_bell_check_fill:before {
+  content: "\e9c6";
+}
+.icon_chart_line_up:before {
+  content: "\e9c5";
+}
+.icon_briefcase:before {
+  content: "\e9bf";
+}
+.icon_cooking_pot:before {
+  content: "\e9c0";
+}
+.icon_martini:before {
+  content: "\e9c1";
+}
+.icon_person_simple_bike:before {
+  content: "\e9c2";
+}
+.icon_projector_screen_chart:before {
+  content: "\e9c3";
+}
+.icon_translate:before {
+  content: "\e9c4";
+}
+.icon_corners_out_transcript:before {
+  content: "\e9be";
+}
+.icon_detective:before {
+  content: "\e9bd";
+}
+.icon_star_four_fill:before {
+  content: "\e9bc";
+}
+.icon_safe_learning:before {
+  content: "\e9bb";
+}
+.icon_calendar_check:before {
+  content: "\e9ba";
+}
+.icon_book_open_user:before {
+  content: "\e9b9";
+}
+.icon_seal_check_fill:before {
+  content: "\e9b8";
+}
+.icon_book_open_text:before {
+  content: "\e9b7";
+}
+.icon_forum:before {
+  content: "\e9b6";
+}
+.icon_graduation_cap:before {
+  content: "\e9b5";
+}
+.icon_search_list:before {
+  content: "\e9b4";
+}
+.icon_yahoo_logo_fill:before {
+  content: "\e9b2";
+}
+.icon_line_logo_fill:before {
+  content: "\e9b3";
+}
+.icon_upload_simple:before {
+  content: "\e9b1";
+}
+.icon_google_logo_fill:before {
+  content: "\e9b0";
+}
+.icon_bell_check:before {
+  content: "\e9af";
+}
+.icon_users_three:before {
+  content: "\e9ac";
+}
+.icon_identification_card:before {
+  content: "\e9ad";
+}
+.icon_buildings:before {
+  content: "\e9ae";
+}
+.icon_square:before {
+  content: "\e9a9";
+}
+.icon_minus_square:before {
+  content: "\e9aa";
+}
+.icon_check_square_fill:before {
+  content: "\e9ab";
+}
+.icon_lock:before {
+  content: "\e9a8";
+}
+.icon_queue_fill:before {
+  content: "\e9a7";
+}
+.icon_devices:before {
+  content: "\e9a6";
+}
+.icon_shield_check_fill:before {
+  content: "\e9a3";
+}
+.icon_x_circle:before {
+  content: "\e9a4";
+}
+.icon_x_circle_fill:before {
+  content: "\e9a5";
+}
+.icon_screencast:before {
+  content: "\e9a1";
+}
+.icon_screencast_fill:before {
+  content: "\e9a2";
+}
+.icon_list_numbers:before {
+  content: "\e9a0";
+}
+.icon_thumbs_up_fill:before {
+  content: "\e99e";
+}
+.icon_thumbs_up:before {
+  content: "\e99f";
+}
+.icon_arrow_clockwise_time:before {
+  content: "\e99c";
+}
+.icon_arrow_counter_clockwise_time:before {
+  content: "\e99d";
+}
+.icon_picture_out_picture_fill:before {
+  content: "\e91e";
+}
+.icon_speaker_heigh:before {
+  content: "\e91f";
+}
+.icon_airplay:before {
+  content: "\e99b";
+}
+.icon_trophy:before {
+  content: "\e999";
+}
+.icon_currency_circle_point:before {
+  content: "\e99a";
+}
+.icon_corners_in:before {
+  content: "\e995";
+}
+.icon_corners_out:before {
+  content: "\e998";
+}
+.icon_module_fill:before {
+  content: "\e994";
+}
+.icon_hash:before {
+  content: "\e996";
+}
+.icon_chats_question:before {
+  content: "\e997";
+}
+.icon_quote_left_fill:before {
+  content: "\e992";
+}
+.icon_quote_right_fill:before {
+  content: "\e993";
+}
+.icon_warning_fill:before {
+  content: "\e990";
+}
+.icon_warning:before {
+  content: "\e991";
+}
+.icon_basket_simple_add:before {
+  content: "\e98a";
+}
+.icon_coupon:before {
+  content: "\e98b";
+}
+.icon_drag:before {
+  content: "\e98c";
+}
+.icon_gear_fill:before {
+  content: "\e98d";
+}
+.icon_headphones_fill:before {
+  content: "\e98e";
+}
+.icon_open_in_new:before {
+  content: "\e98f";
+}
+.icon_tag_simple_fill:before {
+  content: "\e986";
+}
+.icon_pplogo:before {
+  content: "\e987";
+}
+.icon_tag_simple:before {
+  content: "\e988";
+}
+.icon_diamond:before {
+  content: "\e989";
+}
+.icon_circle:before {
+  content: "\e983";
+}
+.icon_calendar_blank_fill:before {
+  content: "\e984";
+}
+.icon_list_card:before {
+  content: "\e985";
+}
+.icon_music_note_simple_fill:before {
+  content: "\e982";
+}
+.icon_rocket:before {
+  content: "\e97f";
+}
+.icon_users:before {
+  content: "\e980";
+}
+.icon_fire:before {
+  content: "\e981";
+}
+.icon_youtube_logo:before {
+  content: "\e900";
+}
+.icon_x:before {
+  content: "\e901";
+}
+.icon_wave_sound:before {
+  content: "\e902";
+}
+.icon_warning_circle_fill:before {
+  content: "\e903";
+}
+.icon_warning_circle:before {
+  content: "\e904";
+}
+.icon_video_camera_ppa:before {
+  content: "\e905";
+}
+.icon_video_camera:before {
+  content: "\e906";
+}
+.icon_user:before {
+  content: "\e907";
+}
+.icon_trash:before {
+  content: "\e908";
+}
+.icon_timer:before {
+  content: "\e909";
+}
+.icon_text_aa:before {
+  content: "\e90a";
+}
+.icon_sun:before {
+  content: "\e90b";
+}
+.icon_storefront:before {
+  content: "\e90c";
+}
+.icon_stop_fill:before {
+  content: "\e90d";
+}
+.icon_star_fill:before {
+  content: "\e90e";
+}
+.icon_star:before {
+  content: "\e90f";
+}
+.icon_squares_four:before {
+  content: "\e910";
+}
+.icon_speaker_simple_x_fill:before {
+  content: "\e911";
+}
+.icon_speaker_simple_x:before {
+  content: "\e912";
+}
+.icon_speaker_low_fill:before {
+  content: "\e913";
+}
+.icon_speaker_low:before {
+  content: "\e914";
+}
+.icon_speaker_high_fill:before {
+  content: "\e915";
+}
+.icon_smiley_sad:before {
+  content: "\e916";
+}
+.icon_smiley:before {
+  content: "\e917";
+}
+.icon_sliders_horizontal:before {
+  content: "\e918";
+}
+.icon_skip_forward:before {
+  content: "\e919";
+}
+.icon_skip_back:before {
+  content: "\e91a";
+}
+.icon_sign_out:before {
+  content: "\e91b";
+}
+.icon_shopping_cart_simple:before {
+  content: "\e91c";
+}
+.icon_share:before {
+  content: "\e91d";
+}
+.icon_question_fill:before {
+  content: "\e920";
+}
+.icon_question:before {
+  content: "\e921";
+}
+.icon_qr_code:before {
+  content: "\e922";
+}
+.icon_push_pin_fill:before {
+  content: "\e923";
+}
+.icon_push_pin:before {
+  content: "\e924";
+}
+.icon_plus:before {
+  content: "\e925";
+}
+.icon_play_fill:before {
+  content: "\e926";
+}
+.icon_play:before {
+  content: "\e927";
+}
+.icon_picture_in_picture_fill:before {
+  content: "\e928";
+}
+.icon_pause_fill:before {
+  content: "\e929";
+}
+.icon_paperclip:before {
+  content: "\e92a";
+}
+.icon_paper_plane_right_fill:before {
+  content: "\e92b";
+}
+.icon_note_pencil:before {
+  content: "\e92c";
+}
+.icon_moon:before {
+  content: "\e92d";
+}
+.icon_minus:before {
+  content: "\e92e";
+}
+.icon_microphone_fill:before {
+  content: "\e92f";
+}
+.icon_megaphone_simple:before {
+  content: "\e930";
+}
+.icon_map_pin:before {
+  content: "\e931";
+}
+.icon_magnifying_glass:before {
+  content: "\e932";
+}
+.icon_lock_fill:before {
+  content: "\e933";
+}
+.icon_list_th:before {
+  content: "\e934";
+}
+.icon_list_bullets:before {
+  content: "\e935";
+}
+.icon_list:before {
+  content: "\e936";
+}
+.icon_link:before {
+  content: "\e937";
+}
+.icon_lightbulb:before {
+  content: "\e938";
+}
+.icon_laptop:before {
+  content: "\e939";
+}
+.icon_instagram_logo:before {
+  content: "\e93a";
+}
+.icon_info_fill:before {
+  content: "\e93b";
+}
+.icon_info:before {
+  content: "\e93c";
+}
+.icon_image:before {
+  content: "\e93d";
+}
+.icon_house:before {
+  content: "\e93e";
+}
+.icon_heart_fill:before {
+  content: "\e93f";
+}
+.icon_heart:before {
+  content: "\e940";
+}
+.icon_headphones:before {
+  content: "\e941";
+}
+.icon_hands_clapping_fill:before {
+  content: "\e942";
+}
+.icon_hands_clapping:before {
+  content: "\e943";
+}
+.icon_globe_hemisphere_west:before {
+  content: "\e944";
+}
+.icon_gift:before {
+  content: "\e945";
+}
+.icon_gear:before {
+  content: "\e946";
+}
+.icon_funnel:before {
+  content: "\e947";
+}
+.icon_folder:before {
+  content: "\e948";
+}
+.icon_file_text:before {
+  content: "\e949";
+}
+.icon_facebook_logo_fill:before {
+  content: "\e94a";
+}
+.icon_facebook_logo_f_fill:before {
+  content: "\e94b";
+}
+.icon_eye_slash_fill:before {
+  content: "\e94c";
+}
+.icon_eye_slash:before {
+  content: "\e94d";
+}
+.icon_eye_fill:before {
+  content: "\e94e";
+}
+.icon_eye:before {
+  content: "\e94f";
+}
+.icon_envelope_simple:before {
+  content: "\e950";
+}
+.icon_dots_three_vertical:before {
+  content: "\e951";
+}
+.icon_dots_three:before {
+  content: "\e952";
+}
+.icon_device_mobile:before {
+  content: "\e953";
+}
+.icon_currency_circle_point_fill:before {
+  content: "\e954";
+}
+.icon_currency_circle_dollar_fill:before {
+  content: "\e955";
+}
+.icon_currency_circle_dollar:before {
+  content: "\e956";
+}
+.icon_credit_card_fill:before {
+  content: "\e957";
+}
+.icon_copy:before {
+  content: "\e958";
+}
+.icon_clock_counter_clockwise:before {
+  content: "\e959";
+}
+.icon_clock:before {
+  content: "\e95a";
+}
+.icon_check_circle_fill:before {
+  content: "\e95b";
+}
+.icon_check_circle:before {
+  content: "\e95c";
+}
+.icon_check:before {
+  content: "\e95d";
+}
+.icon_chats_circle:before {
+  content: "\e95e";
+}
+.icon_chat_teardrop_dots:before {
+  content: "\e95f";
+}
+.icon_chart_line:before {
+  content: "\e960";
+}
+.icon_caret_up_fill:before {
+  content: "\e961";
+}
+.icon_caret_up:before {
+  content: "\e962";
+}
+.icon_caret_right:before {
+  content: "\e963";
+}
+.icon_caret_left:before {
+  content: "\e964";
+}
+.icon_caret_down_up:before {
+  content: "\e965";
+}
+.icon_caret_down_fill:before {
+  content: "\e966";
+}
+.icon_caret_down:before {
+  content: "\e967";
+}
+.icon_camera:before {
+  content: "\e968";
+}
+.icon_calendar_data:before {
+  content: "\e969";
+}
+.icon_calendar_blank:before {
+  content: "\e96a";
+}
+.icon_bookmark_simple_fill:before {
+  content: "\e96b";
+}
+.icon_bookmark_simple:before {
+  content: "\e96c";
+}
+.icon_book:before {
+  content: "\e96d";
+}
+.icon_bell_slash:before {
+  content: "\e96e";
+}
+.icon_bell:before {
+  content: "\e96f";
+}
+.icon_barcode:before {
+  content: "\e970";
+}
+.icon_arrows_out_simple:before {
+  content: "\e971";
+}
+.icon_arrows_in_simple:before {
+  content: "\e972";
+}
+.icon_arrows_down_up:before {
+  content: "\e973";
+}
+.icon_arrow_up:before {
+  content: "\e974";
+}
+.icon_arrow_right:before {
+  content: "\e975";
+}
+.icon_arrow_line_up:before {
+  content: "\e976";
+}
+.icon_arrow_line_right:before {
+  content: "\e977";
+}
+.icon_arrow_line_left:before {
+  content: "\e978";
+}
+.icon_arrow_line_down:before {
+  content: "\e979";
+}
+.icon_arrow_left:before {
+  content: "\e97a";
+}
+.icon_arrow_down:before {
+  content: "\e97b";
+}
+.icon_arrow_counter_clockwise:before {
+  content: "\e97c";
+}
+.icon_arrow_clockwise:before {
+  content: "\e97d";
+}
+.icon_apple_logo_fill:before {
+  content: "\e97e";
+}

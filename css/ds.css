@@ -1,0 +1,171 @@
+/* PressPlay DS 元件樣式（草稿用）— 數值來源見 ../design-system.yaml
+   使用：<html data-theme="dark|light">，元件 class 以 ds- 開頭 */
+
+:root, [data-theme="light"] {
+  --bg: #ffffff; --surface: #f8f9fa; --surface-2: #f1f3f5; --line: #dee2e6;
+  --text: #212529; --text-2: #495057; --text-3: #868e96;
+  --accent: #f4aa10; --accent-strong: #ef8700; --accent-a15: #f4aa1026; --accent-a20: #f4aa1033;
+  --plus: #7950f2; --plus-soft: #9775fa; --plus-a15: #9775fa26;
+  --red: #e84967; --green: #00a03c; --navy: #061733;
+  --mask-40: #00000066; --mask-50: #00000080; --mask-60: #00000099;
+  --shadow-2: 0 0 1px #2125290D, 0 2px 4px #2125291A;
+  --shadow-4: 0 0 1px #2125290D, 0 8px 16px #2125291A;
+  --gap: 24px; --pad: 16px; --container: 1360px;
+  --font: "PingFang TC", system-ui, -apple-system, "Noto Sans TC", sans-serif;
+  --font-price: "SF Pro", system-ui, -apple-system, sans-serif;
+}
+[data-theme="dark"] {
+  --bg: #000000; --surface: #131415; --surface-2: #1c1f23; --line: #343a40;
+  --text: #ffffff; --text-2: #dee2e6; --text-3: #adb5bd;
+  --shadow-2: 0 0 1px #131415, 0 2px 4px #131415E5;
+  --shadow-4: 0 0 1px #131415, 0 8px 16px #131415E5;
+}
+@media (max-width: 767px) { :root { --gap: 16px; } }
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); font-size: 16px; line-height: 24px; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+.ds-container { max-width: var(--container); margin: 0 auto; padding: 0 var(--pad); }
+
+/* 字級 */
+.ds-h3 { font-size: 28px; line-height: 40px; font-weight: 600; }
+.ds-h4 { font-size: 24px; line-height: 36px; font-weight: 600; }
+.ds-h5 { font-size: 20px; line-height: 32px; font-weight: 600; }
+.ds-h6 { font-size: 18px; line-height: 26px; font-weight: 600; }
+.ds-subtitle { font-size: 16px; line-height: 24px; font-weight: 600; }
+.ds-body-md { font-size: 14px; line-height: 20px; }
+.ds-body-sm { font-size: 12px; line-height: 16px; }
+.ds-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.ds-clamp-1 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ds-muted { color: var(--text-3); }
+
+/* 區塊 */
+.ds-section { padding: 24px 0; }
+.ds-section-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.ds-section-head .ds-h5 { margin: 0; }
+.ds-section-gradient { background: linear-gradient(var(--accent-a20) 0, transparent 50%); border-radius: 8px; padding: 16px; }
+.ds-section-plus { background: linear-gradient(var(--plus-a15) 0, transparent 60%); border-radius: 8px; padding: 16px; }
+
+/* Button：高 48/40/32/28，圓角 2 */
+.ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 2px; font-family: inherit; font-weight: 600; cursor: pointer; height: 40px; padding: 0 16px; font-size: 16px; min-width: 88px; }
+.ds-btn-sm { height: 28px; padding: 0 8px; font-size: 12px; min-width: 72px; gap: 4px; }
+.ds-btn-md { height: 32px; padding: 0 12px; font-size: 14px; min-width: 80px; gap: 4px; }
+.ds-btn-xlg { height: 48px; padding: 0 24px; font-size: 20px; min-width: 104px; }
+.ds-btn-primary { background: var(--accent); color: #212529; }
+.ds-btn-plus { background: var(--plus); color: #fff; }
+.ds-btn-outline { background: transparent; color: var(--text); box-shadow: inset 0 0 0 1px var(--line); }
+.ds-btn-ghost { background: transparent; color: var(--text); min-width: 0; padding: 0 4px; }
+.ds-text-link { font-size: 14px; font-weight: 600; color: var(--text-2); }
+.ds-text-link:hover { color: var(--accent); }
+
+/* Chip */
+.ds-chip { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: 160px; font-size: 14px; background: var(--surface-2); color: var(--text-2); white-space: nowrap; border: 0; cursor: pointer; font-family: inherit; }
+.ds-chip.is-active { background: var(--text); color: var(--bg); }
+
+/* Tab：gap 24 */
+.ds-tabs { display: flex; gap: 24px; border-bottom: 1px solid var(--line); margin-bottom: 16px; overflow-x: auto; scrollbar-width: none; }
+.ds-tab { background: none; border: 0; padding: 8px 0; font: 600 16px/24px var(--font); color: var(--text-3); cursor: pointer; border-bottom: 2px solid transparent; white-space: nowrap; }
+.ds-tab.is-active { color: var(--text); border-color: var(--accent); }
+
+/* Tag：每卡最多 2 個，左右 6px */
+.ds-tag { display: inline-block; font-size: 12px; line-height: 16px; padding: 2px 6px; border-radius: 2px; background: var(--accent-a15); color: var(--accent); font-weight: 600; }
+.ds-tag-plus { background: var(--plus-a15); color: var(--plus-soft); }
+.ds-tag-red { background: #e8496726; color: var(--red); }
+
+/* 原生橫列：snap、隱藏捲軸、手機左側 16 留白 */
+.ds-scroller { display: flex; gap: var(--gap); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.ds-scroller::-webkit-scrollbar { display: none; }
+.ds-scroller > * { scroll-snap-align: start; flex: none; }
+@media (max-width: 767px) { .ds-scroller.ds-bleed { margin: 0 calc(var(--pad) * -1); padding: 0 var(--pad); scroll-padding-left: var(--pad); } }
+
+/* 整列卡片（Swiper 行為）：露出下一張 + 34px 圓形箭頭 black-a50 */
+.ds-swiper { position: relative; }
+.ds-swiper .ds-scroller { scroll-behavior: smooth; }
+.ds-swiper-arrow { position: absolute; top: 30%; width: 34px; height: 34px; border-radius: 50%; border: 0; background: var(--mask-50); color: #fff; font-size: 18px; cursor: pointer; z-index: 2; display: flex; align-items: center; justify-content: center; }
+.ds-swiper-arrow.prev { left: -12px; } .ds-swiper-arrow.next { right: -12px; }
+.ds-swiper-arrow[hidden] { display: none; }
+@media (max-width: 767px) { .ds-swiper-arrow { display: none; } }
+.ds-cols-4 > * { width: calc((100% - var(--gap) * 4) / 4.15); }
+.ds-cols-3 > * { width: calc((100% - var(--gap) * 3) / 3.15); }
+.ds-cols-2 > * { width: calc((100% - var(--gap) * 2) / 2.1); }
+@media (max-width: 767px) {
+  .ds-cols-4 > *, .ds-cols-3 > * { width: calc((100% - var(--gap) * 2) / 2.3); }
+  .ds-cols-2 > * { width: 82%; }
+}
+
+/* 專案卡：桌機 16:9、手機 1:1，圖片圓角 4 */
+.ds-project-card { display: flex; flex-direction: column; gap: 8px; }
+.ds-project-card .media { position: relative; aspect-ratio: 16 / 9; border-radius: 4px; overflow: hidden; background: var(--surface-2); }
+.ds-project-card .media img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 767px) { .ds-project-card .media { aspect-ratio: 1 / 1; } }
+.ds-project-card .title { font-size: 16px; line-height: 24px; font-weight: 600; }
+.ds-project-card .creator { font-size: 14px; line-height: 20px; color: var(--text-3); }
+.ds-project-card .tags { display: flex; gap: 4px; flex-wrap: wrap; min-height: 20px; }
+.ds-price { font-family: var(--font-price); font-size: 16px; line-height: 16px; font-weight: 700; color: var(--text); }
+.ds-price s { font-weight: 400; color: var(--text-3); font-size: 14px; margin-right: 4px; }
+
+/* 文章卡：16:9，標題最多 2 行，metadata 14 main-6 */
+.ds-article-card { display: flex; gap: 12px; align-items: flex-start; }
+.ds-article-card .thumb { flex: none; width: 240px; aspect-ratio: 16 / 9; border-radius: 4px; overflow: hidden; background: var(--surface-2); position: relative; }
+.ds-article-card .thumb img { width: 100%; height: 100%; object-fit: cover; }
+.ds-article-card .title { font-size: 16px; line-height: 24px; font-weight: 600; }
+.ds-article-card .meta { font-size: 14px; line-height: 20px; color: var(--text-3); margin-top: 4px; }
+@media (max-width: 767px) { .ds-article-card .thumb { width: 150px; } .ds-article-card .title { font-size: 14px; line-height: 20px; } }
+.ds-article-card.vertical { flex-direction: column; }
+.ds-article-card.vertical .thumb { width: 100%; }
+
+/* 優惠券卡 */
+.ds-coupon-card { display: flex; align-items: stretch; background: var(--surface); border-radius: 8px; overflow: hidden; box-shadow: inset 0 0 0 1px var(--line); min-height: 104px; }
+.ds-coupon-card .left { flex: none; width: 92px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--accent-a15); color: var(--accent); position: relative; }
+.ds-coupon-card .left::after { content: ""; position: absolute; right: -1px; top: 8px; bottom: 8px; border-right: 2px dashed var(--line); }
+.ds-coupon-card .discount { font-family: var(--font-price); font-size: 24px; line-height: 32px; font-weight: 700; }
+.ds-coupon-card .body { flex: 1; min-width: 0; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
+.ds-coupon-card .desc { font-size: 14px; line-height: 20px; font-weight: 600; }
+.ds-coupon-card .foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ds-coupon-card .date { font-size: 12px; line-height: 16px; color: var(--text-3); }
+
+/* Avatar：20/24/32/40/56/64/80/96/160 */
+.ds-avatar { border-radius: 50%; object-fit: cover; background: var(--surface-2); }
+.ds-avatar-56 { width: 56px; height: 56px; } .ds-avatar-80 { width: 80px; height: 80px; } .ds-avatar-96 { width: 96px; height: 96px; }
+
+/* 排行清單 */
+.ds-rank-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px var(--gap); counter-reset: rank; }
+.ds-rank-item { display: grid; grid-template-columns: 24px 56px 1fr; gap: 12px; align-items: center; }
+.ds-rank-item .no { font-family: var(--font-price); font-size: 20px; font-weight: 700; color: var(--accent); text-align: center; }
+.ds-rank-item img { width: 56px; height: 56px; border-radius: 4px; object-fit: cover; }
+@media (max-width: 991px) { .ds-rank-list { grid-template-columns: 1fr; } }
+
+/* Snackbar/Toast：最大寬 336 */
+.ds-toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); max-width: 336px; width: calc(100% - 24px); background: #000000b2; color: #fff; border-radius: 8px; padding: 12px 16px; font-size: 14px; line-height: 20px; z-index: 50; }
+
+/* Skeleton：main-2 */
+.ds-skeleton { background: var(--surface-2); border-radius: 4px; }
+
+/* 點數商城兌換卡（member-mall-coupon-card）：2px 框、頂部標籤、96 方圖、橘點數、虛線缺口、底部按鈕＋備註 */
+.ds-mall-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.ds-mall-grid.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 991px) { .ds-mall-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } }
+@media (max-width: 767px) {
+  .ds-mall-grid, .ds-mall-grid.cols-3 { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 calc(var(--pad) * -1); padding: 0 var(--pad); scroll-padding-left: var(--pad); }
+  .ds-mall-grid::-webkit-scrollbar { display: none; }
+  .ds-mall-grid > * { flex: none; width: min(200px, calc(100vw - 48px)); scroll-snap-align: start; }
+}
+.ds-mall-card { --bd: 2px solid #dee2e6; display: flex; flex-direction: column; border-radius: 8px; min-width: 0; }
+.ds-mall-card .main { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 12px 12px 4px; background: var(--bg); border: var(--bd); border-bottom: 0; border-radius: 8px 8px 0 0; }
+.ds-mall-card .label { margin: -14px 0 12px; padding: 2px 24px; border-radius: 0 0 6px 6px; background: linear-gradient(90deg, #55627c, #1f1810); color: #fff; font-size: 14px; line-height: 20px; }
+.ds-mall-card .img { width: 96px; aspect-ratio: 1 / 1; border-radius: 4px; overflow: hidden; margin-bottom: 8px; }
+.ds-mall-card .img img { width: 100%; height: 100%; object-fit: contain; }
+.ds-mall-card .point { display: flex; align-items: center; gap: 4px; color: #f18a00; font-size: 24px; line-height: 36px; font-weight: 600; }
+.ds-mall-card .point i { width: 24px; height: 24px; border-radius: 50%; background: #f18a00; color: #fff; font: normal 700 14px/24px var(--font-price); }
+.ds-mall-card .sub { font-size: 12px; line-height: 16px; color: var(--text-3); margin-top: 4px; }
+.ds-mall-card .desc { font-size: 14px; line-height: 20px; font-weight: 600; margin-top: 2px; }
+.ds-mall-card .divider { position: relative; height: 13px; background: var(--bg); border-left: var(--bd); border-right: var(--bd); }
+.ds-mall-card .divider::before { content: ""; position: absolute; left: 12px; right: 12px; top: 6px; height: 1.5px; background: repeating-linear-gradient(to right, #d8dee5 0 4px, transparent 4px 10px); }
+.ds-mall-card .notch { position: absolute; top: 0; width: 13px; height: 13px; border: var(--bd); border-radius: 50%; background: var(--bg); }
+.ds-mall-card .notch.l { left: -8px; clip-path: inset(0 0 0 50%); } .ds-mall-card .notch.r { right: -8px; clip-path: inset(0 50% 0 0); }
+.ds-mall-card .foot { display: flex; flex-direction: column; gap: 8px; padding: 4px 12px 12px; background: var(--bg); border: var(--bd); border-top: 0; border-radius: 0 0 8px 8px; }
+.ds-mall-card .foot > .ds-btn { width: 100%; }
+.ds-mall-card .ds-btn:disabled { background: #ced4da; color: #fff; cursor: default; }
+.ds-mall-card .notice { font-size: 12px; line-height: 16px; color: #a0a8b0; text-align: center; }
+@media (max-width: 767px) { .ds-mall-card .label { font-size: 12px; line-height: 16px; } .ds-mall-card .img { width: 80px; } }

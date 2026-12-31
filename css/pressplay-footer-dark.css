@@ -1,0 +1,4 @@
+.pp-footer--dark { background: #212529; color: #adb5bd; }
+.pp-footer--dark a:focus-visible { outline: 2px solid #f4aa10; outline-offset: 3px; }
+.pp-footer--dark .pp-footer-media-item { background: #1c1f23; color: #e9ecef; }
+.pp-footer--dark .pp-footer-media-item:hover { background: #343a40; }

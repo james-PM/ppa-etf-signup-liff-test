@@ -1,0 +1,9 @@
+.pp-header--dark .pp-header-wrapper { background: #131415; color: #e9ecef; box-shadow: 0 -1px 0 #343a40 inset; }
+.pp-header--dark .pp-button:hover,
+.pp-header--dark .pp-member-menu-link:hover { background: #343a40; }
+.pp-header--dark .pp-button:focus-visible { outline: 2px solid #f4aa10; outline-offset: 2px; }
+.pp-header--dark .header-drop-down-menu,
+.pp-header--dark .pp-header-drawer { background: #212529; color: #e9ecef; }
+.pp-header--dark .pp-member-divider { background: #343a40; }
+.pp-header--dark .pp-drawer-login { background: #f4aa10; color: #131415; }
+.pp-header--dark .pp-drawer-login:hover { background: #ef8700; }
