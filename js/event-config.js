@@ -10,6 +10,7 @@ export const EVENT = Object.freeze({
   // 開放中的場次；讀不到時改問 sheetUrl?action=sessions
   sessionsUrl: "https://james-pm.github.io/ppa-high-ticket-sessions/sessions.json",
   lineOaUrl: "https://line.me/R/ti/p/@984oroir",
+  lineChatUrl: "https://line.me/R/oaMessage/@984oroir/",
   lineLoginChannelId: "2013129796",
   // FB／IG 內建瀏覽器改開 LINE App 裡的 LIFF 頁授權；空字串＝不啟用，維持網頁版 LINE 登入
   liffId: "2013129796-8RZGgkd5",

@@ -334,8 +334,12 @@ async function handleLineCallback() {
   if (!params.has("code")) return; // 學員取消 LINE 授權：報名已成立，留在完成畫面讓他手動加好友
 
   const lineButton = qs(".hts-done [data-line-link]");
+  const stickyButton = qs("[data-m-post]");
   qs("[data-done-text]").textContent = "報名完成，正在傳送你的專屬直播連結…";
   lineButton.hidden = true;
+  // 換 userId＋推送要 5～6 秒：手機要把面板打開才看得到進度；底部按鈕先藏起來，免得學員點到 BB 好友連結又收到一則
+  stickyButton.hidden = true;
+  if (sheetQuery.matches) setSheet(true);
   let result = { pushed: false, line: "" };
   try {
     result = await exchangeLineCode(EVENT.sheetUrl, { code: params.get("code"), state: params.get("state"), redirectUri: LINE_CALLBACK });
@@ -344,11 +348,12 @@ async function handleLineCallback() {
   if (result.pushed) {
     qs("[data-done-title]").textContent = "直播連結已送出";
     qs("[data-done-text]").textContent = "專屬直播連結已傳到你的 LINE，請打開 LINE 查看。";
-    qs("[data-m-post]").textContent = "打開 LINE 查看直播連結";
-    setLineLinks(EVENT.lineOaUrl);
-    if (/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) location.href = EVENT.lineOaUrl; // 已是好友，直接開聊天室
+    [lineButton, stickyButton].forEach((link) => { link.textContent = "打開 LINE 查看直播連結"; link.target = MOBILE ? "_self" : "_blank"; link.hidden = false; });
+    setLineLinks(EVENT.lineChatUrl);
+    if (MOBILE) location.href = EVENT.lineChatUrl; // 已是好友，直接開聊天室
     return;
   }
+  stickyButton.hidden = false;
   // 推不到（沒加好友或封鎖）：改走 BotBonnie 好友連結，加好友後會收到帶連結的訊息；電腦版點了會出現 QR code
   setLineLinks(safeLineUrl(result.line) || saved.lineUrl);
   qs("[data-done-text]").textContent = "最後一步：加入官方 LINE 好友，就會收到你的專屬直播連結。";
