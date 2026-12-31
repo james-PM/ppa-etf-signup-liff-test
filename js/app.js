@@ -1,5 +1,5 @@
-import { exchangeLineCode, loadMemberInfo, loadOpenSessions, loadSignupCount, submitRegistration } from "./api-client.js?v=1228b";
-import { EVENT } from "./event-config.js?v=1228b";
+import { exchangeLineCode, loadMemberInfo, loadOpenSessions, loadSignupCount, submitRegistration } from "./api-client.js?v=1231b";
+import { EVENT } from "./event-config.js?v=1231b";
 
 const LINE_HOST_ALLOWLIST = new Set(["r.botbonnie.com", "line.me"]);
 const DONE_KEY = "ppa_signup_done";
