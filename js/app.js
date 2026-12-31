@@ -1,5 +1,5 @@
-import { exchangeLineCode, loadMemberInfo, loadOpenSessions, loadSignupCount, submitRegistration } from "./api-client.js?v=1231c";
-import { EVENT } from "./event-config.js?v=1231c";
+import { exchangeLineCode, loadMemberInfo, loadOpenSessions, loadSignupCount, submitRegistration } from "./api-client.js?v=1231d";
+import { EVENT } from "./event-config.js?v=1231d";
 
 const LINE_HOST_ALLOWLIST = new Set(["r.botbonnie.com", "line.me"]);
 const DONE_KEY = "ppa_signup_done";
@@ -335,7 +335,8 @@ async function handleLineCallback() {
 
   const lineButton = qs(".hts-done [data-line-link]");
   const stickyButton = qs("[data-m-post]");
-  qs("[data-done-text]").textContent = "報名完成，正在傳送你的專屬直播連結…";
+  qs("[data-done-title]").textContent = "正在傳送專屬直播連結";
+  qs("[data-done-text]").textContent = "約需 5 秒，完成後會自動打開 LINE 聊天室。";
   lineButton.hidden = true;
   // 換 userId＋推送要 5～6 秒：手機要把面板打開才看得到進度；底部按鈕先藏起來，免得學員點到 BB 好友連結又收到一則
   stickyButton.hidden = true;
@@ -356,7 +357,8 @@ async function handleLineCallback() {
   stickyButton.hidden = false;
   // 推不到（沒加好友或封鎖）：改走 BotBonnie 好友連結，加好友後會收到帶連結的訊息；電腦版點了會出現 QR code
   setLineLinks(safeLineUrl(result.line) || saved.lineUrl);
-  qs("[data-done-text]").textContent = "最後一步：加入官方 LINE 好友，就會收到你的專屬直播連結。";
+  qs("[data-done-title]").textContent = "最後一步：加入官方 LINE";
+  qs("[data-done-text]").textContent = "加入官方 LINE 好友，就會收到你的專屬直播連結。";
   lineButton.hidden = false;
 }
 
